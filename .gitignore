@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.venv/
+venv/
+
+# Django
+/staticfiles/
+/media/
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
