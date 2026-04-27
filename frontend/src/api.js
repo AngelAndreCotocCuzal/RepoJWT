@@ -12,7 +12,14 @@ API.interceptors.request.use((config) => {
   return config;
 });
 
-export const getTasks = () => API.get("tasks/");
+export const getTasks = ({ page = 1, completed = "", search = "" } = {}) =>
+  API.get("tasks/", {
+    params: {
+      page,
+      ...(completed !== "" ? { completed } : {}),
+      ...(search ? { search } : {}),
+    },
+  });
 export const createTask = (task) => API.post("tasks/", task);
 export const deleteTask = (id) => API.delete(`tasks/${id}/`);
 export const login = (username, password) =>

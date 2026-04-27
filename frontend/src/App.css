@@ -79,10 +79,31 @@ h1 {
   background: var(--danger);
 }
 
+.secondary {
+  background: #1f2937;
+}
+
+.secondary:hover {
+  background: #111827;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 .task-list {
   list-style: none;
   margin: 1rem 0;
   padding: 0;
+}
+
+.controls-row {
+  margin-top: 0.7rem;
+}
+
+.compact {
+  flex: 0 0 190px;
 }
 
 .task-item {
@@ -109,4 +130,14 @@ h1 {
 .message {
   margin-top: 0.9rem;
   color: #7c2d12;
+}
+
+.pager-row {
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.page-indicator {
+  font-weight: 600;
 }
